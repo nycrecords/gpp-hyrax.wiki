@@ -1,0 +1,63 @@
+## Pre-Requisites
+1. Homebrew ([https://brew.sh](https://brew.sh))
+```bash
+# If you don't have Homebrew installed, use the following command to install it.
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+# Update Homebrew, if it was already installed
+brew update
+```
+2. Imagemagick:
+```bash
+brew install imagemagick
+
+# To confirm it JPEG-2000 support is installed
+convert -list format | grep "JP2"
+```
+
+3. LibreOffice
+```bash
+brew install libreoffice
+```
+
+4. FITS
+```bash
+brew install fits
+```
+
+5. Redis
+```
+brew install redis
+
+# Set Redis to launch on boot
+brew services start redis
+```
+
+6. PostgreSQL
+```
+brew install postgres
+
+# Set Postgres to start on boot
+brew services start postgresql
+```
+
+7. Java
+```bash
+brew cask install java8
+```
+
+8. rbenv and Ruby
+```bash
+# Install rbenv and ruby-build
+brew install rbenv ruby-build
+
+# Install Ruby 2.5.3
+rbenv install 2.5.3
+```
+## Setting up your application
+1. Clone the repository using RubyMine
+URL: [https://github.com/nycrecords/gpp-hyrax.git](https://github.com/nycrecords/gpp-hyrax.git)
+
+2. After RubyMine has created the project, run `bundle install`
+
+3. 

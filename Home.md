@@ -1,4 +1,4 @@
 Welcome to the gpp-hyrax wiki!
 
 # Guides
-Setting up your local development environment (Mac OS X)
+[Setting Up Your Local Development Environment (Mac OS X)](https://github.com/nycrecords/gpp-hyrax/wiki/Setting-Up-Your-Local-Development-Environment-(Mac-OS-X))

@@ -17,7 +17,7 @@ convert -list format | grep "JP2"
 
 3. LibreOffice
 ```bash
-brew install libreoffice
+brew cask install libreoffice
 ```
 
 4. FITS

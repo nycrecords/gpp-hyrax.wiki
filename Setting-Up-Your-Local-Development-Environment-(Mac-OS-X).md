@@ -60,7 +60,7 @@ URL: [https://github.com/nycrecords/gpp-hyrax.git](https://github.com/nycrecords
 
 2. Install gems 
 ```bash
-bundle install
+bundle install --path vendor/bundle
 ```
 
 3. Setup your development db:

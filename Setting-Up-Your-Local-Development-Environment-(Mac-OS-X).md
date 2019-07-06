@@ -22,6 +22,7 @@ brew cask install libreoffice
 
 4. FITS
 ```bash
+brew cask install adoptopenjdk
 brew install fits
 ```
 

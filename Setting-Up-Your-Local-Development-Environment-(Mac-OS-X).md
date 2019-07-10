@@ -59,12 +59,22 @@ rbenv install 2.5.3
 1. Clone the repository using RubyMine
 URL: [https://github.com/nycrecords/gpp-hyrax.git](https://github.com/nycrecords/gpp-hyrax.git)
 
-2. Install gems 
+2. Sets a local app Ruby version
+```
+rbenv local 2.5.3
+```
+
+3. Install bundler
+```
+gem install bundler -v '2.0.1'
+```
+
+4. Install gems 
 ```bash
 bundle install --path vendor/bundle
 ```
 
-3. Setup your development db:
+5. Setup your development db:
 ```bash
 bundle exec rake db:migrate
 ```

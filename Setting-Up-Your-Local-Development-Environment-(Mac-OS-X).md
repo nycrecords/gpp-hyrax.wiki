@@ -67,6 +67,7 @@ rbenv local 2.5.3
 3. Install bundler
 ```
 gem install bundler -v '2.0.1'
+gem install bundler -v "$(grep -A 1 "BUNDLED WITH" Gemfile.lock | tail -n 1)" # Works if we update the bundler version in the Gemfile.lock
 ```
 
 4. Install gems 

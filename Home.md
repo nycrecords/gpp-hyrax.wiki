@@ -1,7 +1,7 @@
 GPP Hyrax Documentation
 =======================
 
-Welcome to the GPP Hyrax Documentation. Here you will find documentation for getting your enviornment
+Welcome to the GPP Hyrax Documentation. Here you will find documentation for getting your environment.
 
 Development Guides
 ------------------

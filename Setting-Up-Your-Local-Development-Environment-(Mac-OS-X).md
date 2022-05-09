@@ -44,7 +44,8 @@ brew services start postgresql
 
 7. Java
 ```bash
-brew cask install java8
+brew install openjdk@8
+echo 'export PATH="/usr/local/opt/openjdk@8/bin:$PATH"' >> ~/.zshrc
 ```
 
 8. rbenv and Ruby

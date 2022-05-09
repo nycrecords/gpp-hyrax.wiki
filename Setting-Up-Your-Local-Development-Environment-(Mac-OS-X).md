@@ -73,10 +73,17 @@ gem install bundler -v "$(grep -A 1 "BUNDLED WITH" Gemfile.lock | tail -n 1)" # 
 
 4. Install gems 
 ```bash
-bundle install --path vendor/bundle
+bundle install
 ```
 
 5. Setup your development db:
 ```bash
 bundle exec rake db:migrate
+```
+
+6. Create default hyrax resources
+```
+bin/rails hyrax:default_admin_set:create
+bin/rails hyrax:default_collection_types:create
+bundle exec rake hyrax:workflow:load
 ```

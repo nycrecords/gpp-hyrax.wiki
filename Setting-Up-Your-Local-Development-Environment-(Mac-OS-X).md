@@ -81,14 +81,24 @@ bundle install
 bundle exec rake db:migrate
 ```
 
-6. Create default hyrax resources
+6. Run solr (separate terminal tab/window)
+```
+solr_wrapper
+```
+
+7. Run fedora (separate terminal tab/window)
+```
+fcrepo_wrapper
+```
+
+8. Create default hyrax resources
 ```
 bin/rails hyrax:default_admin_set:create
 bin/rails hyrax:default_collection_types:create
 bundle exec rake hyrax:workflow:load
 ```
 
-7. Create the admin role and a user in the rails console
+9. Create the admin role and a user in the rails console
 ```
 user = User.create(email: 'gzhou@records.nyc.gov')
 admin = Role.create(name: "admin")

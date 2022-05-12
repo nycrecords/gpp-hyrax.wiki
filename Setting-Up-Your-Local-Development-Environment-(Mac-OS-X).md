@@ -88,7 +88,7 @@ bin/rails hyrax:default_collection_types:create
 bundle exec rake hyrax:workflow:load
 ```
 
-7. Create the admin role and a user
+7. Create the admin role and a user in the rails console
 ```
 user = User.create(email: 'gzhou@records.nyc.gov')
 admin = Role.create(name: "admin")
